@@ -472,6 +472,21 @@ textarea { resize: vertical; }
   .timeline .tl-label { font-size: 11px; }
   .timeline .muted { display: none; }
   .auth-card { padding: 22px; }
+  /* mobile list layouts */
+  .cart-line { flex-wrap: wrap; gap: 10px 12px; }
+  .cart-line .list-main { flex: 1 1 calc(100% - 90px); }
+  .cart-line .qty { margin-left: 84px; }
+  .cart-line .line-total { margin-left: auto; min-width: 0; }
+  .list-row { flex-wrap: wrap; gap: 10px 14px; }
+  .list-row .list-main { flex: 1 1 calc(100% - 90px); }
+  .list-row .stock-ctrl { flex-direction: row; flex-wrap: wrap; gap: 10px 12px; margin-left: 0; }
+  .list-row .list-actions { margin-left: auto; }
+  .profile-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .profile-head .stack { width: 100%; }
+  .checkout-table { font-size: 13px; }
+  .checkout-table th, .checkout-table td { padding: 8px 6px; }
+  .checkout-table th:nth-child(3), .checkout-table td:nth-child(3) { display: none; }
+
   .pad { padding: 16px; }
 }
 

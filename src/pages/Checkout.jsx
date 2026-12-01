@@ -35,7 +35,7 @@ export default function Checkout() {
           {groups.map((g) => (
             <div key={g.seller.link} className="card pad">
               <h3>{g.seller.name}</h3>
-              <table className="table">
+              <div className="table-wrap"><table className="table checkout-table">
                 <thead><tr><th>Produto</th><th>Qtd.</th><th>Preço unit.</th><th>Subtotal</th></tr></thead>
                 <tbody>
                   {g.lines.map(({ listing, qty, blocker }) => (
@@ -51,7 +51,7 @@ export default function Checkout() {
                     </tr>
                   ))}
                 </tbody>
-              </table>
+              </table></div>
             </div>
           ))}
           <div className="card pad form">
